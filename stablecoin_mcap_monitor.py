@@ -13,8 +13,8 @@ PAGE_URL = "https://defillama.com/stablecoins"
 BARK_URL = "https://api.day.app/JiQxztpaqb8aNNYQDShQFe"
 THRESHOLD = 285_000_000_000
 CHECK_INTERVAL = 60
-ALERT_TIMES = 4
-ALERT_GAP_SECONDS = 1
+ALERT_TIMES = 5
+ALERT_GAP_SECONDS = 2
 STATE_PATH = os.path.join(os.path.dirname(os.path.abspath(__file__)), "stablecoin_mcap_alert_state.json")
 
 HEADERS = {
